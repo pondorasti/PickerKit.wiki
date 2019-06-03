@@ -11,7 +11,7 @@ Before submitting a new GitHub issue, please make sure to
 - Read the usage guide on [the README](https://github.com/Pondorasti/PickerKit/#usage).
 - Search for [existing GitHub issues](https://github.com/Pondorasti/PickerKit/issues).
 
-If the above doesn't help, please [submit an issue](https://github.com/Pondorasti/PickerKit/issues) on GitHub.
+If the above doesn't help, please [submit an issue](https://github.com/Pondorasti/PickerKit/issues) with the following [format](https://github.com/Pondorasti/PickerKit/tree/master/.github/ISSUE_TEMPLATE) on GitHub.
 
 ## I want to contribute to _PickerKit_
 
